@@ -2,6 +2,8 @@
 
 **ashiato**（足跡）— エージェントが触ったファイルの足跡を辿る。
 
+![ashiato](docs/ashiato.png)
+
 English README is [here](README.md).
 
 プロジェクト全体のファイルを更新順（mtime 降順）でフラット表示する TUI ピッカー。エージェントが編集したばかりのファイルが一番上に浮かび、日ごとのクラスタ（Today / Yesterday、それ以前は日付見出し）で区切られ、シンタックスハイライト付きプレビューで中身を確かめられます。選んだファイルのパスを stdout に出力するか、[akapen](https://github.com/worldnine/akapen) のようなレビュアーへそのまま渡せます。
